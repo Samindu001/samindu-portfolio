@@ -3,7 +3,6 @@ import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   ArrowRight,
-  Download,
   MapPin,
   Sparkles,
   Server,
@@ -81,7 +80,9 @@ function LinuxTerminal() {
 
   useEffect(() => {
     const timer = setInterval(() => {
-      setCommandIndex((previous) => (previous + 1) % terminalCommands.length);
+      setCommandIndex(
+        (previous) => (previous + 1) % terminalCommands.length
+      );
     }, 3500);
 
     return () => clearInterval(timer);
@@ -171,6 +172,7 @@ function SystemMonitor() {
                   <Icon size={12} />
                   {metric.name}
                 </span>
+
                 <span className="font-semibold text-cyan-300">
                   {metric.value}
                 </span>
@@ -267,15 +269,6 @@ export default function Hero() {
             >
               Contact Me
             </a>
-
-            <a
-              href={`${import.meta.env.BASE_URL}Samindu-Chinthana-CV.pdf`}
-              download
-              className="inline-flex items-center gap-2 rounded-lg border border-blue-500/50 bg-blue-500/10 px-6 py-4 font-semibold text-blue-300 transition hover:-translate-y-1 hover:bg-blue-500/20"
-            >
-              Download CV
-              <Download size={17} />
-            </a>
           </div>
 
           <p className="mt-7 text-xs font-medium tracking-[0.12em] text-slate-500">
@@ -352,8 +345,12 @@ export default function Hero() {
           >
             <div className="flex items-center gap-2">
               <Phone size={19} className="text-emerald-400" />
+
               <div>
-                <p className="text-xs font-bold text-white">Asterisk PBX</p>
+                <p className="text-xs font-bold text-white">
+                  Asterisk PBX
+                </p>
+
                 <p className="mt-0.5 text-[9px] text-emerald-400">
                   VoIP Technology
                 </p>
