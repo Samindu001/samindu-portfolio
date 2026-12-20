@@ -21,7 +21,7 @@ import {
   CheckCircle2,
 } from "lucide-react";
 
-import profileImage from "../assets/profile.png";
+import profile from "../assets/profile.webp";
 
 /* ---------------- ANIMATION VARIANTS ---------------- */
 
